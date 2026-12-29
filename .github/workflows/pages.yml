@@ -66,7 +66,7 @@ jobs:
           missing=0
           for f in index.html decode.js decode_motion.js dequant_worker.js sw.js scenes.json \
                    vendor/fflate.js vendor/ffmpeg/index.js vendor/ffmpeg/worker.js vendor/util/index.js \
-                   vendor/core/ffmpeg-core.js vendor/core/ffmpeg-core.wasm LICENSE; do
+                   vendor/core/ffmpeg-core.js vendor/core/ffmpeg-core.wasm LICENSE NOTICE; do
             if [ ! -f "$f" ]; then echo "missing: $f"; missing=1; fi
           done
           [ "$missing" = 0 ]

@@ -57,4 +57,6 @@ rendered whole and cross-faded.
 
 ## Licence
 
-CC BY-NC-ND 4.0, except for the third-party material listed in [LICENSE](LICENSE).
+The code is [MIT](LICENSE). The scenes are not: they stay CC BY-NC-ND 4.0, and the datasets they were
+reconstructed from keep their own terms. The vendored FFmpeg core is GPL. [NOTICE](NOTICE) has the
+details.

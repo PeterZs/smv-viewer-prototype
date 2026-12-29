@@ -1,0 +1,41 @@
+SMV Viewer Prototype
+Copyright (c) 2026 Mingyang Song
+
+The MIT licence in LICENSE covers Mingyang Song's own code and text in this repository: the page,
+decode.js, decode_motion.js, dequant_worker.js, sw.js, the workflow and the README. It does NOT
+cover the scenes or the third-party material below.
+
+
+THE SCENES -- NOT MIT
+
+  scenes/
+      The compressed encodings are Copyright (c) 2026 Mingyang Song, licensed under CC BY-NC-ND 4.0:
+      share them with credit, not commercially, and not in modified form.
+      https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+      They are reconstructions of captures from two datasets, whose own terms still apply to the
+      captured content, including the people and places it depicts:
+        Neural 3D Video (Li et al., CVPR 2022), CC BY-NC 4.0
+          https://github.com/facebookresearch/Neural_3D_Video
+        MeetRoom (Li et al., NeurIPS 2022)
+          https://github.com/AlgoHunt/StreamRF
+
+
+THIRD-PARTY CODE -- UNDER ITS AUTHORS' OWN LICENCES
+
+  vendor/core/
+      the FFmpeg core of ffmpeg.wasm, a GPL build that includes x264 and x265: GPL-2.0-or-later.
+      https://github.com/ffmpegwasm/ffmpeg.wasm -- https://ffmpeg.org/legal.html
+
+  vendor/ffmpeg/, vendor/util/
+      ffmpeg.wasm's JavaScript wrapper, MIT, Copyright (c) 2019 Jerome Wu.
+      https://github.com/ffmpegwasm/ffmpeg.wasm
+
+  vendor/fflate.js
+      fflate, MIT, Copyright (c) Arjun Barrett. https://github.com/101arrowz/fflate
+
+  the WebGL2 splat rasterizer inside index.html
+      after antimatter15's `splat`, MIT, Copyright (c) 2023 Kevin Kwok.
+      https://github.com/antimatter15/splat
+
+The MIT permission notice for the three MIT entries is the same text as in LICENSE.
